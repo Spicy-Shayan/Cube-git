@@ -1,0 +1,76 @@
+
+@font-face{
+  font-family:'frfont';
+  src:url('../fonts/byekan.ttf');
+}
+button{
+  width:150px;
+  height:100px;
+  font-size: 30pt;
+  border-radius:20px;
+  background-color:#3A1EF8;
+}
+.banner{
+  font-family:'frfont';
+  text-align:center;
+  padding:50px;
+  width:88%;
+  position:fixed;
+  top:0;
+  background-color:#FF0F00ee;
+  border-radius:20px;
+  box-shadow:0 4px 50px black;
+}
+.banner-content{
+  color:white;
+  padding:20px 20px;
+  border:6px dashed blue;
+}
+.main{
+  box-shadow:0px 0px 40px #0019B2;
+  background-color:#E4F3F0;
+  margin:80px 7px 80px 7px;
+  border-radius:12px;
+  border:2px solid gray;
+  padding:5px 20px 5px 20px;
+}
+.titles{
+  cursor:pointer;
+  border-radius:8px;
+  text-align:center;
+  font-size:3.4em;
+  background-color:#4C8091;
+}
+.contents{
+  font-size:2.5em;
+  font-family:'frfont';
+}
+.circle_center{
+  text-align:center;
+  border:1px solid gray;
+  border-radius:50px;
+  cursor:pointer;
+}
+img{
+  width:400px;
+  margin:0 auto;
+  display:block;
+}
+.download_class{
+  width:75%;
+  height:auto;
+  display:block;
+  margin:50px auto;
+  background-color:#1BC62E;
+  color:White;
+  box-shadow:0 9px 30px blue;
+}
+.download_class_disabled{
+  width:75%;
+  height:auto;
+  display:block;
+  margin:20px auto;
+  background-color:#7D7D7D;
+  color:White;
+  box-shadow:0 9px 30px #1E1E1E;
+}
