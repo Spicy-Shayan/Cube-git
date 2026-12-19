@@ -58,6 +58,7 @@ img{
   display:block;
 }
 .download_class{
+  transition: 2s;
   width:75%;
   height:auto;
   display:block;
@@ -65,6 +66,10 @@ img{
   background-color:#1BC62E;
   color:White;
   box-shadow:0 9px 30px blue;
+}
+.download_class:hover{
+  transform: translateY(-20px);
+  background-color: #ff0000;
 }
 .download_class_disabled{
   width:75%;
